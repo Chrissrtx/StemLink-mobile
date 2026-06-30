@@ -13,7 +13,7 @@ function wait(ms: number) {
 }
 
 const client = axios.create({
-  baseURL: process.env.EXPO_PUBLIC_API_URL || 'https://stem-link-api.vercel.app/api', // Fallback URL o variable EXPO_PUBLIC
+  baseURL: process.env.EXPO_PUBLIC_API_URL || 'https://stem-link-app-1.onrender.com', // Fallback al backend de Render
   timeout: 10000,
   headers: {
     'Content-Type': 'application/json',
